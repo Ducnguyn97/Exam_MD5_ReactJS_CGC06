@@ -1,0 +1,113 @@
+{
+  "categories": [
+    {
+      "id": "C01",
+      "name": "Khoa học",
+      "description": "Sách khoa học"
+    },
+    {
+      "id": "C02",
+      "name": "Văn học",
+      "description": "Sách văn học"
+    },
+    {
+      "id": "C03",
+      "name": "Thiếu nhi",
+      "description": "Sách thiếu nhi"
+    },
+    {
+      "id": "C04",
+      "name": "Lịch sử",
+      "description": "Sách lịch sử"
+    },
+    {
+      "id": "C05",
+      "name": "Kinh tế",
+      "description": "Sách kinh tế"
+    },
+    {
+      "id": "C06",
+      "name": "Tâm lý học",
+      "description": "Sách tâm lý học"
+    },
+    {
+      "id": "C07",
+      "name": "Công nghệ",
+      "description": "Sách công nghệ"
+    },
+    {
+      "id": "C08",
+      "name": "Nghệ thuật",
+      "description": "Sách nghệ thuật"
+    },
+    {
+      "id": "C09",
+      "name": "Sức khỏe",
+      "description": "Sách sức khỏe"
+    },
+    {
+      "id": "C10",
+      "name": "Du lịch",
+      "description": "Sách du lịch"
+    },
+    {
+      "id": "C11",
+      "name": "Nấu ăn",
+      "description": "Sách nấu ăn"
+    },
+    {
+      "id": "C12",
+      "name": "Thể thao",
+      "description": "Sách thể thao"
+    },
+    {
+      "id": "C13",
+      "name": "Triết học",
+      "description": "Sách triết học"
+    }
+  ],
+  "books": [
+    {
+      "id": "BO-0001",
+      "name": "Vũ trụ kỳ bí",
+      "categoryId": "C01",
+      "importDate": "01/05/2024",
+      "quantity": 10
+    },
+    {
+      "id": "BO-0003",
+      "name": "Dế Mèn phiêu lưu",
+      "categoryId": "C03",
+      "importDate": "10/02/2024",
+      "quantity": 3
+    },
+    {
+      "id": "BO-0004",
+      "title": "Learn Java",
+      "categoryId": "C07",
+      "importDate": "1/12/2025",
+      "quantity": 5
+    },
+    {
+      "id": "BO-0006",
+      "name": "Learn Java",
+      "categoryId": "C07",
+      "importDate": "01/12/2025",
+      "quantity": 1
+    },
+    {
+      "id": "BO-0007",
+      "name": "Learn JS",
+      "categoryId": "C07",
+      "importDate": "01-12-2025",
+      "quantity": 2
+    },
+    {
+      "id": "BO-0010",
+      "name": "thai giáo",
+      "categoryId": "C09",
+      "importDate": "01/12/2025",
+      "quantity": 1
+    }
+  ]
+}
