@@ -42,7 +42,7 @@ export default function BookList() {
     return (
         <div className="container">
             <div className="header">
-                <h2 className="title">Danh sách sách</h2>
+                <h2 className="title">Thư viện SkyGarden</h2>
                 <Link to="/add">
                     <button className="button primary">Thêm mới sách</button>
                 </Link>
